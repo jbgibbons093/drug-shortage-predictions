@@ -1,0 +1,37 @@
+{
+  "last_updated": "2026-03-11",
+  "data_through": "2025-09",
+  "total_drugs_monitored": 6923,
+  "active_shortages": 169,
+  "new_shortages_this_month": 1,
+  "resolved_this_month": 15,
+  "elevated_risk_count": 172,
+  "model_metrics": {
+    "auroc": 0.9918535038295523,
+    "auprc": 0.9672946921309414,
+    "f1": 0.9635303326857256,
+    "checkpoint": "best_model_calibrated.pt"
+  },
+  "model_config": {
+    "architecture": "Temporal Fusion Transformer",
+    "architecture_version": 2,
+    "multi_head": true,
+    "encoder_length": 24,
+    "decoder_length": 6,
+    "hidden_size": 64
+  },
+  "prediction_source": "model",
+  "data_sources": [
+    "FDA Drug Shortage Database",
+    "NADAC (National Average Drug Acquisition Cost)",
+    "Medicaid State Drug Utilization Data",
+    "Medicare Part D Prescriber Data",
+    "FDA Inspection Database",
+    "FDA Warning Letters",
+    "FDA Adverse Event Reporting (FAERS)",
+    "FDA Drug Recall Database",
+    "FEMA Disaster Declarations",
+    "FDA Orange Book (Patents & Exclusivity)",
+    "FDA Drug Master Files (API Sourcing)"
+  ]
+}
